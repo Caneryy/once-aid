@@ -8,12 +8,13 @@ Runs on Stellar testnet, unaudited.
 
 ![Two desks and the public ledger](docs/demo.png)
 
+- **Live demo:** [caneryy.github.io/once-aid](https://caneryy.github.io/once-aid/), no wallet needed
 - **Contract:** [`CD3JIVLDAC7WKQSI5MD3OVNOMQCQKNYOYABLYEI3K4KTWDRYG2YVXEOZ`](https://stellar.expert/explorer/testnet/contract/CD3JIVLDAC7WKQSI5MD3OVNOMQCQKNYOYABLYEI3K4KTWDRYG2YVXEOZ)
 - **Video:** [`docs/demo.mp4`](docs/demo.mp4)
 
 ## Try it
 
-Needs Node 22.18 or newer. No wallet, key or `.env`.
+Open the [live demo](https://caneryy.github.io/once-aid/), or run it yourself with Node 22.18 or newer. No wallet, key or `.env`.
 
 ```bash
 npm install
