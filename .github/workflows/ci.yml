@@ -3,6 +3,7 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -25,9 +26,10 @@ jobs:
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with: { path: apps/web/dist }
-  # Needs Settings > Pages > Source: GitHub Actions.
+  # Publishes the demo. Start it by hand from the Actions tab, after setting
+  # Settings > Pages > Source to GitHub Actions.
   pages:
-    if: github.ref == 'refs/heads/main'
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
     needs: [contract, web]
     runs-on: ubuntu-latest
     permissions: { pages: write, id-token: write }
