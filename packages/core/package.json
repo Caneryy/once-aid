@@ -1,0 +1,12 @@
+{
+  "name": "@once/core",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "exports": "./src/index.ts",
+  "dependencies": {
+    "@noble/curves": "^2.5.2",
+    "@noble/hashes": "^2.5.1",
+    "@stellar/stellar-sdk": "^17.5.0"
+  }
+}

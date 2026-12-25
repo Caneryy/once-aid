@@ -1,0 +1,63 @@
+{
+  "network": "testnet",
+  "contractId": "CD3JIVLDAC7WKQSI5MD3OVNOMQCQKNYOYABLYEI3K4KTWDRYG2YVXEOZ",
+  "response": 1,
+  "steps": [
+    {
+      "step": "Open response",
+      "outcome": "#1, cap 100 XLM per person, 2-of-3 guardians",
+      "tx": "ba50102b8b6bbb6698101a7518f648f9c0c05616db3a00090d547f003339a931"
+    },
+    {
+      "step": "Fund North Relief",
+      "outcome": "500 XLM",
+      "tx": "8cca8cfce6465c2ddd15b4c913f908b6592181ccb57d73f281bb054ee0afb2e2"
+    },
+    {
+      "step": "Fund Harbour Aid",
+      "outcome": "500 XLM",
+      "tx": "ea895018fe62c613ea3ccc69f4805b1fa1f5a9b0de8de7c1252a4797f923cdd4"
+    },
+    {
+      "step": "Delegate to a field key",
+      "outcome": "may assist, can never withdraw",
+      "tx": "e89c08e3da224753820aa41db923cb79786e7dcc27f39f8556f406ca9fff2964"
+    },
+    {
+      "step": "North Relief assists person A",
+      "outcome": "paid 60, withheld 0",
+      "tx": "3bc8e1558ac87d382b2ebbf1f7cbf75dbbbc4cfc39b503b1f4ab6725e16db371"
+    },
+    {
+      "step": "Guardian 1 goes offline",
+      "outcome": "the other two still produce the same tag"
+    },
+    {
+      "step": "Harbour Aid assists person A, other wallet",
+      "outcome": "paid 40, withheld 20",
+      "tx": "a4d8abe88d4103ef6fe572441ca811758ce3c766e1703bf4c69e793e65f46f0a"
+    },
+    {
+      "step": "Harbour Aid tries person A again",
+      "outcome": "paid 0, withheld 60",
+      "tx": "504ec175b7d6ec947722c1c7a51dc3e7889ba7f1034700cc941060e7510aad8a"
+    },
+    {
+      "step": "A stranger asks guardians about person A",
+      "outcome": "refused by every guardian"
+    },
+    {
+      "step": "Audit person A from their ID",
+      "outcome": "100 XLM on the ledger"
+    },
+    {
+      "step": "Guardian 2 goes offline too",
+      "outcome": "one guardian alone cannot derive a tag"
+    },
+    {
+      "step": "Harbour Aid withdraws",
+      "outcome": "460 XLM unspent",
+      "tx": "5df1dda7124efeb3e582c47d0e44024646ca3117f658938f69571e3ad58eaa0c"
+    }
+  ]
+}
