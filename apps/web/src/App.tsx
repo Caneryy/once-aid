@@ -36,7 +36,7 @@ export function App() {
           </ul>
         </section>
       </main>
-      <footer>Built for Stellar Hacks: Full Orbit. Apache-2.0.</footer>
+      <footer>Runs on Stellar testnet. Apache-2.0.</footer>
     </>
   )
 }

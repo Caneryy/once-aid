@@ -1,6 +1,6 @@
 # Security and limits
 
-Once is a hackathon prototype. Nobody has audited it.
+Once is a prototype. Nobody has audited it.
 
 ## Who can learn what
 

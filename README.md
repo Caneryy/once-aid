@@ -4,7 +4,7 @@
 
 After a disaster, several organisations hand out cash in the same city. People get paid twice by accident while others get nothing. Finding the overlap normally means pooling lists of vulnerable people in one database. Once finds it on Stellar, and the ID number never leaves the desk where it was typed.
 
-Built for Stellar Hacks: Full Orbit. Runs on Stellar testnet, unaudited.
+Runs on Stellar testnet, unaudited.
 
 ![Two desks and the public ledger](docs/demo.png)
 
