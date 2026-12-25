@@ -26,10 +26,10 @@ jobs:
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with: { path: apps/web/dist }
-  # Publishes the demo. Start it by hand from the Actions tab, after setting
-  # Settings > Pages > Source to GitHub Actions.
+  # Publishes the demo on every push to main, once Settings > Pages > Source
+  # is set to GitHub Actions. Skipped until then.
   pages:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    if: github.event.repository.has_pages && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: [contract, web]
     runs-on: ubuntu-latest
     permissions: { pages: write, id-token: write }
